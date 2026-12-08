@@ -14,7 +14,7 @@ Repository Structure:
      • Info.txt
 
 2. R Code Files:
-   - The R Markdown notebook (HSSC_COMPARATIVE_SETTLEMENT_SYSTEMS_V13.Rmd) contains the code to:
+   - The R Markdown notebook (HSSC_COMPARATIVE_SETTLEMENT_SYSTEMS.Rmd) contains the code to:
      a) Load required packages.
      b) Download the RData files directly from GitHub.
      c) Validate and harmonize the layers, and compute recorded extent, local aggregation, regional dispersion, exact overlay, directional proximity, optimal transport, and recurrence.
@@ -46,7 +46,7 @@ Software and Key Package Versions:
 Getting Started:
 ----------------------------------
 1. Clone or download this repository.
-2. Open the R Markdown notebook (HSSC_COMPARATIVE_SETTLEMENT_SYSTEMS_V13.Rmd) in RStudio.
+2. Open the R Markdown notebook (HSSC_COMPARATIVE_SETTLEMENT_SYSTEMS.Rmd) in RStudio.
 3. Ensure that you have an active Internet connection; the code downloads the RData files directly from GitHub. To work offline, set the environment variable HSSC_DATA_DIR to a local copy of the RData folder before running the notebook.
 4. Knit the notebook, or run it from top to bottom, to reproduce the analysis and generate all figures and tables as presented in the manuscript. The number of parallel workers and the memory reserve can be adjusted in the params section of the YAML header, and rendering to PDF requires a LaTeX distribution such as TinyTeX.
 5. For any issues, consult the comments in the code or contact the corresponding author.
